@@ -1,0 +1,235 @@
+{
+ "version": 1,
+ "buildId": "2026-11-18.0",
+ "source": "overture 2026-11-18.0",
+ "files": [
+  {
+   "name": "buildings-1.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    102.1,
+    19.7,
+    104.0,
+    23.5
+   ],
+   "bytes": 11764571
+  },
+  {
+   "name": "buildings-2.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    104.0,
+    21.6,
+    105.9,
+    23.5
+   ],
+   "bytes": 24794304
+  },
+  {
+   "name": "buildings-3.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    105.9,
+    21.6,
+    109.7,
+    23.5
+   ],
+   "bytes": 8391582
+  },
+  {
+   "name": "buildings-4.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    104.0,
+    19.7,
+    104.95,
+    21.6
+   ],
+   "bytes": 7058648
+  },
+  {
+   "name": "buildings-5.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    104.95,
+    20.65,
+    105.9,
+    21.6
+   ],
+   "bytes": 53953427
+  },
+  {
+   "name": "buildings-6.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    105.9,
+    20.65,
+    107.8,
+    21.6
+   ],
+   "bytes": 72973720
+  },
+  {
+   "name": "buildings-7.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    107.8,
+    19.7,
+    109.7,
+    21.6
+   ],
+   "bytes": 741283
+  },
+  {
+   "name": "buildings-8.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    104.95,
+    19.7,
+    105.9,
+    20.65
+   ],
+   "bytes": 26513060
+  },
+  {
+   "name": "buildings-9.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    105.9,
+    19.7,
+    107.8,
+    20.65
+   ],
+   "bytes": 41541120
+  },
+  {
+   "name": "buildings-10.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    102.1,
+    15.9,
+    105.9,
+    19.7
+   ],
+   "bytes": 40036331
+  },
+  {
+   "name": "buildings-11.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    105.9,
+    15.9,
+    109.7,
+    19.7
+   ],
+   "bytes": 29869510
+  },
+  {
+   "name": "buildings-12.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    102.1,
+    8.3,
+    105.9,
+    15.9
+   ],
+   "bytes": 56893970
+  },
+  {
+   "name": "buildings-13.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    105.9,
+    14.0,
+    109.7,
+    15.9
+   ],
+   "bytes": 34486094
+  },
+  {
+   "name": "buildings-14.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    105.9,
+    12.1,
+    109.7,
+    14.0
+   ],
+   "bytes": 47133576
+  },
+  {
+   "name": "buildings-15.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    105.9,
+    11.15,
+    107.8,
+    12.1
+   ],
+   "bytes": 25258444
+  },
+  {
+   "name": "buildings-16.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    107.8,
+    10.2,
+    109.7,
+    12.1
+   ],
+   "bytes": 21438483
+  },
+  {
+   "name": "buildings-17.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    105.9,
+    10.2,
+    106.85,
+    11.15
+   ],
+   "bytes": 61267576
+  },
+  {
+   "name": "buildings-18.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    106.85,
+    10.2,
+    107.8,
+    11.15
+   ],
+   "bytes": 24339314
+  },
+  {
+   "name": "buildings-19.pmtiles",
+   "minzoom": 15,
+   "maxzoom": 15,
+   "bounds": [
+    105.9,
+    8.3,
+    109.7,
+    10.2
+   ],
+   "bytes": 22141447
+  }
+ ]
+}
